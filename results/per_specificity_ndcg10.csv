@@ -1,0 +1,4 @@
+specificity,n,bm25,semantic,fixed_hybrid,tuned_linear,adaptive_v2
+broad,39,0.2468,0.3204,0.3000,0.3457,0.2661
+moderate,19,0.0730,0.3705,0.2223,0.3519,0.2658
+specific,153,0.1896,0.3528,0.3161,0.3708,0.3170

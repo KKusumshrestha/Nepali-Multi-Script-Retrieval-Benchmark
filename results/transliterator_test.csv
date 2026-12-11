@@ -1,0 +1,9 @@
+romanized_input,expected_devanagari,produced_devanagari,correct
+bibaha darta ajai?,विवाह दर्ता अझै?,विवाह दर्ता अझै?,yes
+nagarikta kasari banaune,नागरिकता कसरी बनाउने,नागरिकता कसरी बनाउने,yes
+kampani darta online?,कम्पनी दर्ता online?,कम्पनी दर्ता online?,yes
+passport renew garna kati lagxa,राहदानी नवीकरण गर्न कति लाग्छ,राहदानी नवीकरण गर्न कति लाग्छ,yes
+lalpurja kasari paune,लालपुर्जा कसरी पाउने,लालपुर्जा कसरी पाउने,yes
+bhata kati paune,भत्ता कति पाउने,भत्ता कति पाउने,yes
+nata pramanit kaha,नाता प्रमाणित कहाँ,नाता प्रमाणित कहाँ,yes
+janma darta kaha huncha,जन्म दर्ता कहाँ हुन्छ,जन्म दर्ता कहाँ हुन्छ,yes

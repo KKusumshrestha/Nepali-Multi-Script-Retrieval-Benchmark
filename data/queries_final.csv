@@ -1,0 +1,289 @@
+﻿query_id,query_text,script,language,service_category,specificity,length,scenario,intended_relevant_doc_ids,notes
+BIR-Q001,जन्म दर्ता कहाँ?,Devanagari,ne,birth_death_marriage,broad,short,S2,BIR-BAIT-001,fragmentary; first-time
+BIR-Q002,"आमाको death registration बुबा निकै वृद्ध हुनुहुन्छ, छोराले गरिदिन मिल्छ कि?",Devanagari,ne,birth_death_marriage,specific,medium,S7,BIR-BAIT-012,code-switching; family representative; compound yes/no
+BIR-Q003,दुर्गम गाउँबाट बसाइँसराइ दर्ता गर्न वडा नै पुग्नुपर्छ कि online हुन्छ?,Devanagari,ne,birth_death_marriage,specific,medium,S11,BIR-BAIT-008;BIR-BAIT-009,code-switching; rural/remote; compound yes/no
+BIR-Q004,"विदेशी आमा हुनुहुन्छ र बुबाको ठेगाना थाहा छैन, बच्चाको जन्मदर्ता कसरी गर्ने?",Devanagari,ne,birth_death_marriage,specific,long,S13,BIR-BAIT-002,complex case; foreign parent; missing father
+BIR-Q005,"डिभोर्सको form बुझाएँ तर certificate कहिले पाइन्छ, अब फेरि वडा जानुपर्छ?",Devanagari,ne,birth_death_marriage,specific,medium,S15,BIR-BAIT-010;BIR-BAIT-011,code-switching; after submission
+BIR-Q006,bibaha darta ajai?,Romanized,ne-romanized,birth_death_marriage,broad,short,S15,BIR-BAIT-005,fragmentary; after submission
+BIR-Q007,pahilo choti janma darta garna kata bata suru garne?,Romanized,ne-romanized,birth_death_marriage,moderate,medium,S2,BIR-BAIT-001,first-time
+BIR-Q008,"buba hidna saknu hunna, mrityu darta ko kaam chhora le garna milcha?",Romanized,ne-romanized,birth_death_marriage,specific,medium,S7,BIR-BAIT-012,family representative
+BIR-Q009,"district office dherai tada cha, basai sarai ko paper ward mai bujhauna milcha ki",Romanized,ne-romanized,birth_death_marriage,specific,long,S11,BIR-BAIT-008;BIR-BAIT-009,rural/remote; spelling variation; ends with ki
+BIR-Q010,"jail ma bachcha janmeko re ani parents ko documents pura chaina re, birth darta garna kun proof mancha re?",Romanized,ne-romanized,birth_death_marriage,specific,long,S13,BIR-BAIT-004,rambling repeated re; code-switching; complex case
+BIR-Q011,Can I register a marriage if my spouse is missing?,Latin,en,birth_death_marriage,specific,medium,S13,BIR-BAIT-006,complex case
+BIR-Q012,What happens after submitting the birth registration form?,Latin,en,birth_death_marriage,moderate,medium,S15,BIR-BAIT-001,after submission
+BIR-Q013,May my daughter report her elderly father’s death for registration?,Latin,en,birth_death_marriage,specific,medium,S7,BIR-BAIT-012,family representative
+BIR-Q014,How do I register in Nepal a divorce completed abroad?,Latin,en,birth_death_marriage,specific,medium,S13,BIR-BAIT-011,complex case; foreign divorce
+BIR-R2-Q001,बसाइँसराइ fee?,Mixed,mixed,birth_death_marriage,broad,short,S9,BIR-BAIT-009,fragmentary; code-switched; cost-conscious
+BIR-R2-Q002,मृत्यु प्रमाण हरायो?,Devanagari,ne,birth_death_marriage,broad,short,S6,BIR-BAIT-012,fragmentary; lost document
+BIR-R2-Q003,"सूचक भनेको को हो, घटना दर्तामा यसको काम के हुन्छ?",Devanagari,ne,birth_death_marriage,moderate,medium,S3,BIR-BAIT-001;BIR-BAIT-005;BIR-BAIT-012,confused by official language
+BIR-R2-Q004,"विदेशमा बच्चा जन्मेको छ, embassy को birth paper ले नेपालमा दर्ता हुन्छ?",Mixed,mixed,birth_death_marriage,specific,long,S4,BIR-BAIT-004,code-switched; diaspora; foreign birth
+BIR-R2-Q005,"पुरानो विवाह दर्ता certificate च्यातियो, अर्को प्रति निकाल्दा कति शुल्क लाग्छ?",Devanagari,ne,birth_death_marriage,specific,medium,S6,BIR-BAIT-005,code-switching; damaged document; cost-conscious
+BIR-R2-Q006,divorce darta ko paisa kati lagxa?,Romanized,ne-romanized,birth_death_marriage,specific,medium,S9,BIR-BAIT-010,spelling variation; Romanized-only; cost-conscious
+BIR-R2-Q007,bidesh ma death bhako manche ko mrityu darta Nepal ma kasle garne?,Romanized,ne-romanized,birth_death_marriage,specific,medium,S4,BIR-BAIT-013,diaspora; foreign death
+BIR-R2-Q008,"nepali type aaudaina, roman letter ma basai sarai form bharda mancha ki",Romanized,ne-romanized,birth_death_marriage,specific,long,S12,BIR-BAIT-008;BIR-BAIT-009,Romanized-only; spelling variation; ends with ki
+BIR-R2-Q009,Can I replace a damaged marriage registration certificate?,Latin,en,birth_death_marriage,specific,medium,S6,BIR-BAIT-005,lost or damaged document
+BIR-R2-Q010,How much is late registration for a family migration record?,Latin,en,birth_death_marriage,specific,medium,S9,BIR-BAIT-009,cost-conscious; migration deadline
+BUS-Q001,कम्पनी नाम खाली?,Devanagari,ne,business_registration,broad,short,S2,BUS-OCR-004,fragmentary; first-time
+BUS-Q002,"पहिलो पटक company register गर्दै छु, OCR मा सुरु कहाँबाट गर्ने?",Devanagari,ne,business_registration,moderate,medium,S2,BUS-OCR-001,code-switching; first-time
+BUS-Q003,"नाम reserve भनेको के हो, साधारण भाषामा बुझाइदिनु?",Devanagari,ne,business_registration,moderate,medium,S3,BUS-OCR-003;BUS-OCR-004,code-switching; confused by official language
+BUS-Q004,मोबाइलबाट कम्पनीको account बनाएर documents upload गर्न मिल्छ कि computer नै चाहिन्छ?,Devanagari,ne,business_registration,specific,long,S8,BUS-OCR-001;BUS-OCR-005,code-switching; online-first; compound yes/no
+BUS-Q005,"नामको request पठाइसकेँ तर status pending छ, अब फेरि submit गर्ने कि कुर्ने?",Devanagari,ne,business_registration,specific,long,S15,BUS-OCR-006;BUS-OCR-008,after submission; code-switching; conversational
+BUS-Q006,kampani darta online?,Romanized,ne-romanized,business_registration,broad,short,S12,BUS-OCR-001,fragmentary; intentional spelling variation; Romanized-only
+BUS-Q007,pahilo choti company kholna OCR user kasari banaune?,Romanized,ne-romanized,business_registration,specific,medium,S2,BUS-OCR-001,first-time; Romanized-only
+BUS-Q008,company ko naam available cha ki chaina online kata check garne?,Romanized,ne-romanized,business_registration,specific,medium,S8,BUS-OCR-004,online-first; compound yes/no
+BUS-Q009,"portal ko password birse, login nagari name reservation ko draft feri kholna milcha ki",Romanized,ne-romanized,business_registration,specific,long,S15,BUS-OCR-002;BUS-OCR-006,after submission; informal spelling; ends with ki
+BUS-Q010,"nepali type garna aaudaina, English letter mai company objective lekhda accept huncha?",Romanized,ne-romanized,business_registration,specific,medium,S12,BUS-OCR-005,Romanized-only; code-switching; spelling variation
+BUS-Q011,How do I create an OCR account before registering a company?,Latin,en,business_registration,specific,medium,S2,BUS-OCR-001,first-time; online account
+BUS-Q012,What does company objective mean on the registration portal?,Latin,en,business_registration,moderate,medium,S3,BUS-OCR-005,confused by official language
+BUS-Q013,Can I reserve a company name from my phone?,Latin,en,business_registration,specific,medium,S8,BUS-OCR-003;BUS-OCR-004,online-first
+BUS-Q014,Where can I see whether my submitted company-name request was approved?,Latin,en,business_registration,specific,medium,S15,BUS-OCR-006;BUS-OCR-008,after submission; status check
+BUS-R2-Q001,OCR fee कति?,Mixed,mixed,business_registration,broad,short,S9,BUS-OCR-001,fragmentary; code-switched; cost-conscious
+BUS-R2-Q002,कम्पनी login हरायो?,Devanagari,ne,business_registration,broad,short,S6,BUS-OCR-002,fragmentary; lost access details
+BUS-R2-Q003,"आजै नाम approve गराउनुछ, request छिटो submit गर्ने उपाय के हो?",Devanagari,ne,business_registration,specific,medium,S1,BUS-OCR-003;BUS-OCR-006,urgent name request
+BUS-R2-Q004,"दर्ता भइसकेको कम्पनीको पुरानो user details छैन, नयाँ account बनाउन कुन proof चाहिन्छ?",Mixed,mixed,business_registration,specific,long,S6,BUS-OCR-007,code-switched; lost account details; verification
+BUS-R2-Q005,"सञ्चालक विदेशमा छन्, company portal को काम परिवारले गरिदिन मिल्छ कि?",Devanagari,ne,business_registration,specific,medium,S7,BUS-OCR-002;BUS-OCR-007,code-switching; family representative; compound yes/no
+BUS-R2-Q006,company name book garda kati paisa lagxa?,Romanized,ne-romanized,business_registration,specific,medium,S9,BUS-OCR-003;BUS-OCR-004,spelling variation; cost-conscious
+BUS-R2-Q007,"OCR ko username birsiyo, purano registered company ko access kasari firta paune?",Romanized,ne-romanized,business_registration,specific,medium,S6,BUS-OCR-002;BUS-OCR-007,lost login details; informal spelling
+BUS-R2-Q008,"gau bata OCR office dherai tada cha, company objective ra files online nai pathauna milcha ki",Romanized,ne-romanized,business_registration,specific,long,S11,BUS-OCR-005,rural/remote; spelling variation; ends with ki
+BUS-R2-Q009,Can a company director authorize a relative to manage the OCR account?,Latin,en,business_registration,specific,medium,S7,BUS-OCR-002;BUS-OCR-007,family representative
+BUS-R2-Q010,How much does the complete company-name reservation process cost?,Latin,en,business_registration,specific,medium,S9,BUS-OCR-003;BUS-OCR-006,cost-conscious
+CIT-Q001,नागरिकता आजै?,Devanagari,ne,citizenship,broad,short,S1,RAME-CIT-001,fragmentary; urgent
+CIT-Q002,"पहिलोचोटि नागरिकता निकाल्दै छु, सुरुमा वडा जाने कि प्रशासन?",Devanagari,ne,citizenship,moderate,medium,S2,MORA-CIT-001;CHIT-CIT-001,first-time; compound yes/no
+CIT-Q003,"हराएको नागरीकताको copy आजै चाहियो, छिटो निकाल्ने बाटो के हो?",Devanagari,ne,citizenship,specific,medium,S1,MORA-CIT-005;CHIT-CIT-003,intentional spelling variation; code-switching; urgent
+CIT-Q004,"विदेशमा छु, मेरो नागरिकताको प्रतिलिपि घरको मान्छेले नेपालमा निकाल्न मिल्छ कि म आफैं आउनुपर्छ?",Devanagari,ne,citizenship,specific,long,S4,MORA-CIT-005;TANA-CIT-004,diaspora; compound yes/no
+CIT-Q005,बिहेपछि नागरिकतामा श्रीमानको नाम थप्न marriage certificate मात्रै पुग्छ कि अरू proof पनि चाहिन्छ?,Devanagari,ne,citizenship,specific,long,S13,DARC-CIT-004,code-switching; complex case; verification
+CIT-Q006,nagrikta kati din?,Romanized,ne-romanized,citizenship,broad,short,S1,RAME-CIT-001,fragmentary; spelling variant
+CIT-Q007,pahilo patak nagarikta banauna ward bata k liyera jane?,Romanized,ne-romanized,citizenship,specific,medium,S2,BAIT-CIT-001;KAIL-CIT-001,first-time
+CIT-Q008,"mero citizenship harayo photo pani chaina, record bata feri banauna milcha?",Romanized,ne-romanized,citizenship,specific,medium,S13,MORA-CIT-005;RAME-CIT-002,code-switching; lost documents
+CIT-Q009,"bidesh ma baseko dherai bhayo, non resident citizenship ko lagi Nepal nai aaunu parcha ki",Romanized,ne-romanized,citizenship,specific,long,S4,CHIT-CIT-004,diaspora; ends with ki
+CIT-Q010,"aama foreign ho re ani mero birth certificate cha re, nagriktaa nikalda kun proof mancha re?",Romanized,ne-romanized,citizenship,specific,long,S13,MORA-CIT-001;DARC-CIT-001,rambling repeated re; spelling variation; foreign parent; verification
+CIT-Q011,Can I get my first citizenship card today?,Latin,en,citizenship,moderate,medium,S1,MORA-CIT-001;CHIT-CIT-001,urgent; first-time
+CIT-Q012,Can neither parent come with me for citizenship?,Latin,en,citizenship,specific,medium,S2,DARC-CIT-001;KAIL-CIT-001,first-time; verification
+CIT-Q013,Would a scanned citizenship record be accepted for a replacement copy?,Latin,en,citizenship,specific,medium,S14,CHIT-CIT-003;BAIT-CIT-004,verification
+CIT-Q014,Which office is fastest for adding my husband’s name to citizenship?,Latin,en,citizenship,specific,medium,S13,DARC-CIT-004,comparison; complex case
+CIT-R2-Q001,नाबालक परिचयपत्र online?,Mixed,mixed,citizenship,broad,short,S8,MORA-CIT-006;DARC-CIT-005,fragmentary; code-switched; online-first
+CIT-R2-Q002,अंगिकृत भनेको?,Devanagari,ne,citizenship,broad,short,S3,MORA-CIT-003;CHIT-CIT-002,fragmentary; confused by official language
+CIT-R2-Q003,"नागरिकता अभिलेखीकरण भनेको के हो, सामान्य भाषामा भन्नु न?",Devanagari,ne,citizenship,moderate,medium,S3,MORA-CIT-005,confused by official language; conversational
+CIT-R2-Q004,"पुरानो नागरिकता पानीले बिग्रियो, प्रतिलिपि निकाल्दा कति शुल्क लाग्छ?",Devanagari,ne,citizenship,specific,medium,S6,CHIT-CIT-003;BAIT-CIT-004,damaged document; cost-conscious
+CIT-R2-Q005,online form बाट नाबालक ID बनाउन मिल्छ कि office मै जानुपर्छ?,Mixed,mixed,citizenship,specific,long,S8,MORA-CIT-006;TANA-CIT-006,code-switched; online-first; compound yes/no
+CIT-R2-Q006,nagrikta copy ko paisa kati lagxa?,Romanized,ne-romanized,citizenship,specific,medium,S9,TANA-CIT-004;RAME-CIT-002,spelling variation; cost-conscious
+CIT-R2-Q007,"citizenship card chyatiyo, duplicate nikalna original ko tukra chaincha?",Romanized,ne-romanized,citizenship,specific,medium,S6,MORA-CIT-005;CHIT-CIT-003,lost/damaged document; code-switching
+CIT-R2-Q008,"nepali type aaudaina, roman letter ma nagariktaa application bharda accept huncha ki",Romanized,ne-romanized,citizenship,specific,long,S12,RAME-CIT-001;BAIT-CIT-001,Romanized-only; spelling variation; ends with ki
+CIT-R2-Q009,Can citizenship renunciation be started through an online application?,Latin,en,citizenship,specific,medium,S8,CHIT-CIT-006,online-first; renunciation
+CIT-R2-Q010,How much does a non-resident Nepali citizenship application cost?,Latin,en,citizenship,specific,medium,S9,CHIT-CIT-004,cost-conscious; non-resident citizenship
+DRV-Q001,लाइसेन्स trial कहिले?,Devanagari,ne,driving_license,broad,short,S10,DRV-DOTM-003,fragmentary; time-pressed; code-switching
+DRV-Q002,"पहिलो पटक licence बनाउँदै छु, online form कहाँबाट सुरु गर्ने?",Devanagari,ne,driving_license,moderate,medium,S2,DRV-DOTM-001;DRV-DOTM-003,first-time; code-switching
+DRV-Q003,म्याद सकिएको लाइसेन्स renew गर्न पुरानो card बोकेर जाने कि नयाँ आवेदन भर्ने?,Devanagari,ne,driving_license,specific,long,S5,DRV-DOTM-005;DRV-BAG-003,renewal; code-switching; compound yes/no
+DRV-Q004,मोबाइलबाट category थप्ने आवेदन दिन मिल्छ कि computer चाहिन्छ?,Devanagari,ne,driving_license,specific,medium,S8,DRV-DOTM-001;DRV-DOTM-004,online-first; code-switching; compound yes/no
+DRV-Q005,"ट्रायल दिएपछि result आएको छैन, application status अब कहाँ हेर्ने?",Devanagari,ne,driving_license,specific,medium,S15,DRV-DOTM-008,after submission; code-switching
+DRV-Q006,lisence card ready?,Romanized,ne-romanized,driving_license,broad,short,S15,DRV-DOTM-008;DRV-BAG-003,fragmentary; intentional spelling variation
+DRV-Q007,pahilo driving license ko lagi k k document lanu parcha?,Romanized,ne-romanized,driving_license,specific,medium,S2,DRV-DOTM-003;DRV-BAG-001,first-time; code-switching
+DRV-Q008,expire bhayeko license renew garda kati din ma smart card aaucha?,Romanized,ne-romanized,driving_license,specific,medium,S5,DRV-DOTM-005;DRV-BAG-003,renewal; time question
+DRV-Q009,"phone bata EDLVRS kholda province select bhayena, office gayera form bharna milcha ki",Romanized,ne-romanized,driving_license,specific,long,S8,DRV-DOTM-001;DRV-DOTM-003,online-first; spelling variation; ends with ki
+DRV-Q010,"trial fail bhako re retrial ko date pani dekhayena re, aba feri payment garne ho re ki k garne?",Romanized,ne-romanized,driving_license,specific,long,S15,DRV-DOTM-007;DRV-DOTM-008,rambling repeated re; after submission
+DRV-Q011,Can I apply for my first driving licence online?,Latin,en,driving_license,specific,medium,S2,DRV-DOTM-001;DRV-DOTM-003,first-time; online-first
+DRV-Q012,How many days after renewal can I collect the smart card?,Latin,en,driving_license,specific,medium,S10,DRV-DOTM-005;DRV-BAG-003,time-pressed; card pickup
+DRV-Q013,What happens after I submit a licence category-addition request?,Latin,en,driving_license,moderate,medium,S15,DRV-DOTM-004;DRV-DOTM-008,after submission
+DRV-Q014,Where can I correct a wrong birth date on my licence?,Latin,en,driving_license,specific,medium,S15,DRV-DOTM-009,licence correction
+DRV-R2-Q001,लाइसेन्स copy आजै?,Mixed,mixed,driving_license,broad,short,S1,DRV-DOTM-006,fragmentary; code-switched; urgent
+DRV-R2-Q002,EDLVRS भनेको?,Devanagari,ne,driving_license,broad,short,S3,DRV-DOTM-001,fragmentary; confused by official language
+DRV-R2-Q003,नम्बरसमेत हराएको लाइसेन्सको प्रतिलिपि निकाल्न सुरुमा के गर्ने?,Devanagari,ne,driving_license,specific,medium,S6,DRV-DOTM-006;DRV-BAG-002,lost document
+DRV-R2-Q004,"आजै category थप्नुछ, urgent आवेदन दिएर trial छिटो पाउन मिल्छ कि?",Mixed,mixed,driving_license,specific,long,S1,DRV-DOTM-004;DRV-BAG-001,code-switched; urgent; compound yes/no
+DRV-R2-Q005,पुनःप्रयोगात्मक परीक्षा भनेको फेरि ट्रायल दिने हो कि छुट्टै प्रक्रिया हो?,Devanagari,ne,driving_license,moderate,medium,S3,DRV-DOTM-007,confused by official language; compound yes/no
+DRV-R2-Q006,license duplicate banauda total paisa kati lagxa?,Romanized,ne-romanized,driving_license,specific,medium,S9,DRV-DOTM-006;DRV-BAG-002,spelling variation; cost-conscious
+DRV-R2-Q007,"driving lisence ko naam mistake cha, sachyauna kati charge lagcha?",Romanized,ne-romanized,driving_license,specific,medium,S9,DRV-DOTM-009,spelling variation; correction cost
+DRV-R2-Q008,"nepali type aaudaina, roman letter ma EDLVRS application bharda accept huncha ki",Romanized,ne-romanized,driving_license,specific,long,S12,DRV-DOTM-001;DRV-DOTM-003,Romanized-only; spelling variation; ends with ki
+DRV-R2-Q009,Can I get an urgent replacement for a lost driving licence?,Latin,en,driving_license,specific,medium,S1,DRV-DOTM-006;DRV-BAG-002,urgent; lost document
+DRV-R2-Q010,What does practical retrial mean in the licence system?,Latin,en,driving_license,moderate,medium,S3,DRV-DOTM-007,confused by official language
+EDU-Q001,NOC status?,Latin,en,education,broad,short,S15,NOC-EDU-008,fragmentary; after submission
+EDU-Q002,जापान language पढ्न NOC apply गर्दा कति fee लाग्छ?,Devanagari,ne,education,specific,medium,S9,NOC-EDU-004,code-switching; cost-conscious
+EDU-Q003,मोबाइलबाट study NOC को form भर्न मिल्छ कि computer चाहिन्छ?,Devanagari,ne,education,specific,medium,S8,NOC-EDU-008,code-switching; online-first; compound yes/no
+EDU-Q004,"विदेशमै पढिरहेको छु, NOC को कागज घरको मान्छेले नेपालमा बुझाउन मिल्छ?",Devanagari,ne,education,specific,long,S4,NOC-EDU-013,diaspora; family submission
+EDU-Q005,ब्याचलरपछि master level मा NHPC दर्ता गर्न तल्लो तहको certificate फेरि चाहिन्छ?,Devanagari,ne,education,specific,long,S13,EDU-NHPC-007;EDU-NHPC-009,intentional spelling variation; code-switching; level upgrade
+EDU-Q006,पशु डाक्टरको licence exam को pattern कस्तो हुन्छ?,Devanagari,ne,education,specific,medium,S13,EDU-VCN-001;EDU-VCN-002,code-switching; qualification exam
+EDU-Q007,noc kati lagxa?,Romanized,ne-romanized,education,broad,short,S9,NOC-EDU-008,fragmentary; intentional spelling variation
+EDU-Q008,bidesh bata NHPC registration ko documents online upload garna milcha?,Romanized,ne-romanized,education,specific,medium,S4,EDU-NHPC-008,diaspora; online-first; code-switching
+EDU-Q009,NOC form submit garepachi approve bhayo ki bhayena kata herne?,Romanized,ne-romanized,education,specific,medium,S15,NOC-EDU-008,after submission; status check
+EDU-Q010,"diploma 2 years bhanda ali kam cha re tara admission letter aaisakyo re, NOC dincha ki didaina re?",Romanized,ne-romanized,education,specific,long,S13,NOC-EDU-006,rambling repeated re; unusual qualification path
+EDU-Q011,vet council exam ko form English letter mai bharna milcha ki,Romanized,ne-romanized,education,specific,medium,S8,EDU-VCN-001,online-first; Romanized spelling; ends with ki
+EDU-Q012,Can someone in Nepal submit my study NOC documents while I am abroad?,Latin,en,education,specific,long,S4,NOC-EDU-013,diaspora
+EDU-Q013,How much is the total NHPC registration and exam fee?,Latin,en,education,specific,medium,S9,EDU-NHPC-002;EDU-NHPC-010,cost-conscious
+EDU-Q014,Where can I check what happens after submitting my veterinary exam application?,Latin,en,education,specific,medium,S15,EDU-VCN-001;EDU-VCN-002,after submission
+EDU-R2-Q001,NOC deadline आज?,Mixed,mixed,education,broad,short,S10,NOC-EDU-008,fragmentary; code-switched; time-pressed
+EDU-R2-Q002,NHPC certificate हरायो?,Devanagari,ne,education,broad,short,S6,EDU-NHPC-001,fragmentary; lost document; code-switching
+EDU-R2-Q003,"पहिलो पटक engineering NOC लिँदै छु, सुरुमा कुन कागज मिलाउने?",Devanagari,ne,education,specific,medium,S2,NOC-EDU-002,first-time; code-switching
+EDU-R2-Q004,"बुबा बिरामी हुनुहुन्छ, NHPC exam को document छोराले बुझाउन मिल्छ कि?",Mixed,mixed,education,specific,long,S7,EDU-NHPC-002,code-switched; family representative; compound yes/no
+EDU-R2-Q005,"admission छिट्टै बन्द हुँदैछ, bachelor NOC कति दिनभित्र तयार हुन्छ?",Devanagari,ne,education,specific,medium,S10,NOC-EDU-008,time-pressed; code-switching
+EDU-R2-Q006,"noc ko original paper harayo, duplicate kasari nikalne?",Romanized,ne-romanized,education,specific,medium,S6,NOC-EDU-013,spelling variation; lost document
+EDU-R2-Q007,pahilo choti NHPC naam darta garda kun level ko kagaj chainxa?,Romanized,ne-romanized,education,specific,medium,S2,EDU-NHPC-001;EDU-NHPC-005;EDU-NHPC-006,Romanized-only; spelling variation; first-time
+EDU-R2-Q008,"vet exam ko deadline najik cha, family le form ko documents bujhauna milcha ki",Romanized,ne-romanized,education,specific,long,S12,EDU-VCN-001,Romanized-only; family representative; ends with ki
+EDU-R2-Q009,Can I replace a lost NHPC registration certificate?,Latin,en,education,specific,medium,S6,EDU-NHPC-001,lost document
+EDU-R2-Q010,How long does an engineering study NOC normally take?,Latin,en,education,specific,medium,S10,NOC-EDU-002,time-pressed
+HEA-Q001,free bed आजै?,Devanagari,ne,health,broad,short,S1,HEA-KMC-002,fragmentary; code-switching; urgent
+HEA-Q002,"लक्षित वर्ग भनेको को हो, सजिलो भाषामा बुझाइदिनु?",Devanagari,ne,health,moderate,medium,S3,HEA-MOHP-001;HEA-HIB-004,confused by official language
+HEA-Q003,"बुबा ७० वर्षको हुनुहुन्छ, health बिमा छोराले गरिदिन मिल्छ कि?",Devanagari,ne,health,specific,medium,S7,HEA-HIB-003;HEA-HIB-004,family representative; code-switching; compound yes/no
+HEA-Q004,स्वास्थ्य बिमाको premium तिरेपछि जम्मा कति रकमसम्म treatment पाइन्छ?,Devanagari,ne,health,specific,medium,S9,HEA-HIB-002,code-switching; cost-conscious; spelling variation
+HEA-Q005,विपन्न बिरामीको free treatment लिन कुन proof अस्पतालले मान्छ?,Devanagari,ne,health,specific,medium,S14,HEA-MOHP-001;HEA-KMC-001,code-switching; verification
+HEA-Q006,bima kati parcha?,Romanized,ne-romanized,health,broad,short,S9,HEA-HIB-002,fragmentary; informal spelling; cost-conscious
+HEA-Q007,"aaja treatment chaiyo, kun hospital ma free bed cha?",Romanized,ne-romanized,health,specific,medium,S1,HEA-KMC-002,urgent; code-switching
+HEA-Q008,senior citizen ko free hospital service bhaneko k k ho?,Romanized,ne-romanized,health,moderate,medium,S3,HEA-DOHS-006,confused by official language; code-switching
+HEA-Q009,"budho buba hidna saknu hunna, health insurance ko form chhora le bujhauna milcha?",Romanized,ne-romanized,health,specific,long,S7,HEA-HIB-003;HEA-HIB-004,family representative; spelling variation
+HEA-Q010,"rato card cha re insurance free huncha re, hospital jada aru kun proof boknu parcha re ki",Romanized,ne-romanized,health,specific,long,S14,HEA-HIB-004,rambling repeated re; verification; ends with ki
+HEA-Q011,Can I get free treatment at a hospital today?,Latin,en,health,specific,medium,S1,HEA-MOHP-001;HEA-KMC-002,urgent treatment
+HEA-Q012,How much is the total family health insurance premium?,Latin,en,health,specific,medium,S9,HEA-HIB-002,cost-conscious
+HEA-Q013,Which documents prove eligibility for government-paid health insurance?,Latin,en,health,specific,medium,S14,HEA-HIB-004,verification
+HEA-Q014,Where can my elderly father receive subsidized care and a free video X-ray?,Latin,en,health,specific,long,S7,HEA-DOHS-006;HEA-KMC-004,family representative; senior health service
+HEA-R2-Q001,बिमा enrollment online?,Mixed,mixed,health,broad,short,S8,HEA-HIB-003,fragmentary; code-switched; online-first
+HEA-R2-Q002,पहिलो health बिमा?,Devanagari,ne,health,broad,short,S2,HEA-HIB-003,fragmentary; first-time; code-switching
+HEA-R2-Q003,"स्वास्थ्य बिमामा पहिलोचोटि जोडिँदै छु, सुरुमा कहाँ नाम लेखाउने?",Devanagari,ne,health,moderate,medium,S2,HEA-HIB-003,first-time enrollment
+HEA-R2-Q004,"विदेशमा छु, नेपालमा आमाको insurance enrollment दाइले गरिदिन मिल्छ कि?",Mixed,mixed,health,specific,long,S4,HEA-HIB-003;HEA-HIB-004,code-switched; diaspora; family representative; compound yes/no
+HEA-R2-Q005,"गाउँबाट अस्पताल टाढा छ, निःशुल्क भिडियो एक्सरे नजिकको केन्द्रमा पाइन्छ?",Devanagari,ne,health,specific,long,S11,HEA-KMC-004,rural/remote; free X-ray
+HEA-R2-Q006,pahilo patak health bima card banauna kata naam lekhne?,Romanized,ne-romanized,health,specific,medium,S2,HEA-HIB-003,Romanized-only; spelling variation; first-time
+HEA-R2-Q007,online bata insurance enrollment ko details bharna milxa?,Romanized,ne-romanized,health,specific,medium,S8,HEA-HIB-003,online-first; spelling variation
+HEA-R2-Q008,bidesh basne chhora le Nepal ma hajurama ko senior health service milauna milcha ki,Romanized,ne-romanized,health,specific,medium,S12,HEA-DOHS-006,Romanized-only; diaspora; ends with ki
+HEA-R2-Q009,Can a family member enroll an elderly person in health insurance?,Latin,en,health,specific,medium,S4,HEA-HIB-003;HEA-HIB-004,diaspora/family representative
+HEA-R2-Q010,Where can rural patients find the nearest free video X-ray service?,Latin,en,health,specific,medium,S11,HEA-KMC-004,rural/remote; service location
+LAND-Q001,लालपुर्जा हरायो?,Devanagari,ne,land_registration,broad,short,S6,LAND-DAIL-009,fragmentary; lost document
+LAND-Q002,"नामसारी भनेको के हो, सजिलो भाषामा कसरी गर्ने बताइदिनु?",Devanagari,ne,land_registration,moderate,medium,S3,LAND-DAIL-002,confused by official language
+LAND-Q003,"बुबा हिँड्न सक्नुहुन्न, जग्गा नाम सार्ने काम छोराले गरिदिन मिल्छ कि?",Devanagari,ne,land_registration,specific,medium,S7,LAND-DAIL-002,family representative; compound yes/no
+LAND-Q004,अदालतको फैसला भएको जग्गा आफ्नो नाममा ल्याउन judgment copy मात्रै पुग्छ कि अरू proof पनि चाहिन्छ?,Devanagari,ne,land_registration,specific,long,S13,LAND-DAIL-005,code-switching; court case; verification
+LAND-Q005,नापीमा छुटेको जग्गा दर्ता गर्दा पुरानो रसिद accept हुन्छ कि हुँदैन?,Devanagari,ne,land_registration,specific,medium,S14,LAND-DAIL-003,code-switching; verification; compound yes/no
+LAND-Q006,jagga namesari kati?,Romanized,ne-romanized,land_registration,broad,short,S3,LAND-DAIL-002,fragmentary; informal spelling
+LAND-Q007,lalpurja harayo copy nikalna kun proof liyera malpot jane?,Romanized,ne-romanized,land_registration,specific,medium,S6,LAND-DAIL-009,lost document; verification
+LAND-Q008,budho buba ko jagga ko kaam chhora le power paper liyera garna milcha?,Romanized,ne-romanized,land_registration,specific,medium,S7,LAND-DAIL-002;LAND-DAIL-008,family representative; code-switching
+LAND-Q009,"arko jilla ma pass gareko likhat cha re tara yaha ko record ma dekhidaina re, dakhil kharej kata garne re?",Romanized,ne-romanized,land_registration,specific,long,S13,LAND-DAIL-007,rambling repeated re; inter-district deed; spelling variation
+LAND-Q010,"birta jagga ko purano kagaj matra cha, teslai aile darta garna milcha ki",Romanized,ne-romanized,land_registration,specific,long,S13,LAND-DAIL-012,complex case; informal spelling; ends with ki
+LAND-Q011,What does dakhil kharej mean in simple words?,Latin,en,land_registration,moderate,medium,S3,LAND-DAIL-004;LAND-DAIL-005;LAND-DAIL-006,confused by official language
+LAND-Q012,Can my son handle the land transfer for me?,Latin,en,land_registration,specific,medium,S7,LAND-DAIL-002,family representative
+LAND-Q013,Which evidence is accepted to correct an owner name on land records?,Latin,en,land_registration,specific,medium,S14,LAND-DAIL-008,verification
+LAND-Q014,How do I transfer auctioned land into the buyer’s name?,Latin,en,land_registration,specific,medium,S13,LAND-DAIL-006,complex case; auction
+LAND-R2-Q001,मालपोत fee?,Mixed,mixed,land_registration,broad,short,S9,LAND-DAIL-001,fragmentary; code-switched; cost-conscious
+LAND-R2-Q002,पहिलो जग्गा दर्ता?,Devanagari,ne,land_registration,broad,short,S2,LAND-DAIL-001,fragmentary; first-time
+LAND-R2-Q003,"लिखत पास पहिलोचोटि गर्दै छु, मालपोतमा सुरु कहाँबाट गर्ने?",Devanagari,ne,land_registration,moderate,medium,S2,LAND-DAIL-001,first-time; citizen phrasing
+LAND-R2-Q004,लालपुर्जामा photo थप्न online निवेदन दिन मिल्छ कि कार्यालय जानुपर्छ?,Mixed,mixed,land_registration,specific,medium,S8,LAND-DAIL-010,code-switched; online-first; compound yes/no
+LAND-R2-Q005,"गाउँबाट मालपोत धेरै टाढा छ, तीन पुस्ते विवरणको कागज वडामै बुझाउन मिल्छ कि जिल्लामै पुग्नुपर्छ?",Devanagari,ne,land_registration,specific,long,S11,LAND-DAIL-011,rural/remote; compound yes/no
+LAND-R2-Q006,jagga likhat pass garda total paisa kati lagxa?,Romanized,ne-romanized,land_registration,specific,medium,S12,LAND-DAIL-001,spelling variation; cost-conscious; Romanized-only
+LAND-R2-Q007,mobile bata lalpurja ma photo halne request pathauna milcha?,Romanized,ne-romanized,land_registration,specific,medium,S8,LAND-DAIL-010,online-first; code-switching
+LAND-R2-Q008,"mero pahilo jagga ho, kitta nakati deed pass garna kun kun kagaj bokne?",Romanized,ne-romanized,land_registration,specific,long,S2,LAND-DAIL-001,first-time; spelling variation; Romanized-only
+LAND-R2-Q009,Can I check the land deed registration process online?,Latin,en,land_registration,moderate,medium,S8,LAND-DAIL-001,online-first
+LAND-R2-Q010,How much does adding three-generation details to a land record cost?,Latin,en,land_registration,specific,medium,S9,LAND-DAIL-011,cost-conscious
+LOC-Q001,नाता प्रमाणित कहाँ?,Devanagari,ne,local_government,broad,short,S3,LOC-KALI-002,fragmentary; confused by official language
+LOC-Q002,"नाम correction सिफारिस भनेको के हो, सजिलो भाषामा बुझाइदिनु?",Devanagari,ne,local_government,moderate,medium,S3,LOC-KALI-001,code-switching; confused by official language
+LOC-Q003,"बुबा हिँड्न सक्नुहुन्न, नाता प्रमाणितको काम छोराले गरिदिन मिल्छ कि?",Devanagari,ne,local_government,specific,medium,S7,LOC-KALI-002,family representative; compound yes/no
+LOC-Q004,"घर भाडामा दिएको छु, rent tax जम्मा कति तिर्नुपर्छ र कहाँ बुझाउने?",Devanagari,ne,local_government,specific,long,S9,LOC-SHUD-003,code-switching; cost-conscious
+LOC-Q005,"वडा धेरै टाढा छ, योजना सम्झौताको document अरूले बुझाउन मिल्छ कि म आफैं जानुपर्छ?",Devanagari,ne,local_government,specific,long,S11,LOC-KONJ-001,code-switching; rural/remote; compound yes/no
+LOC-Q006,ward sifaris kagaj?,Romanized,ne-romanized,local_government,broad,short,S14,LOC-KALI-001,fragmentary; spelling variation; verification
+LOC-Q007,budho buba ko nata pramanit chhora le garauna milcha?,Romanized,ne-romanized,local_government,specific,medium,S7,LOC-KALI-002,family representative; informal spelling
+LOC-Q008,sampati kar ra gharjagga kar eutai ho ki farak ho?,Romanized,ne-romanized,local_government,moderate,medium,S3,LOC-SHUD-001,confused by official language; compound yes/no
+LOC-Q009,"ward office dherai tada cha, naam correction sifaris ko form aru le bujhauna milcha?",Romanized,ne-romanized,local_government,specific,medium,S11,LOC-KALI-001,rural/remote; spelling variation
+LOC-Q010,"gharbeti kar kati re ani malpot pani chuttai tirnu parcha re, exact rate kun proof ma herne re ki",Romanized,ne-romanized,local_government,specific,long,S9,LOC-SHUD-002;LOC-SHUD-003,rambling repeated re; cost-conscious; verification; ends with ki
+LOC-Q011,Can my son complete ward kinship verification for me?,Latin,en,local_government,specific,medium,S7,LOC-KALI-002,family representative
+LOC-Q012,How much property tax do I pay in total?,Latin,en,local_government,specific,medium,S9,LOC-SHUD-001,cost-conscious
+LOC-Q013,Which documents prove eligibility for a ward name-correction letter?,Latin,en,local_government,specific,medium,S14,LOC-KALI-001,verification
+LOC-Q014,Where can a remote consumer committee submit its project agreement papers?,Latin,en,local_government,specific,medium,S11,LOC-KONJ-001,rural/remote; plan agreement
+LOC-R2-Q001,वडा letter आजै?,Mixed,mixed,local_government,broad,short,S1,LOC-KALI-001,fragmentary; code-switched; urgent
+LOC-R2-Q002,कर receipt हरायो?,Devanagari,ne,local_government,broad,short,S6,LOC-SHUD-001;LOC-SHUD-002,fragmentary; lost document; code-switching
+LOC-R2-Q003,"पहिलो पटक घरजग्गा कर तिर्दै छु, सुरुमा कुन कागज लैजाने?",Devanagari,ne,local_government,specific,medium,S2,LOC-SHUD-001,first-time local tax payment
+LOC-R2-Q004,"आजै नाम सच्याउने recommendation चाहियो, application दिएपछि तुरुन्त पाइन्छ कि?",Mixed,mixed,local_government,specific,long,S1,LOC-KALI-001,code-switched; urgent; compound yes/no
+LOC-R2-Q005,"पुरानो नाता प्रमाणित कागज च्यातियो, अर्को प्रति वडा कार्यालयबाट कसरी लिने?",Devanagari,ne,local_government,specific,long,S6,LOC-KALI-002,damaged document; replacement request
+LOC-R2-Q006,pahilo choti ghar bahal kar tirna kun form bharne?,Romanized,ne-romanized,local_government,specific,medium,S2,LOC-SHUD-003,Romanized-only; spelling variation; first-time
+LOC-R2-Q007,online bata yojana samjhauta ko papers upload garna milxa?,Romanized,ne-romanized,local_government,specific,medium,S8,LOC-KONJ-001,online-first; spelling variation
+LOC-R2-Q008,"nepali type aaudaina, roman letter ma naam correction sifaris ko nibedan lekhna milcha ki",Romanized,ne-romanized,local_government,specific,medium,S12,LOC-KALI-001,Romanized-only; spelling variation; ends with ki
+LOC-R2-Q009,Can I request a replacement kinship certificate online?,Latin,en,local_government,specific,medium,S8,LOC-KALI-002,online-first; lost document
+LOC-R2-Q010,What documents are needed for a first house-rent tax payment?,Latin,en,local_government,specific,medium,S2,LOC-SHUD-003,first-time local tax payment
+PAS-Q001,पासपोर्ट आजै?,Devanagari,ne,passport,broad,short,S10,BAIT-PAS-002,fragmentary; time-pressed
+PAS-Q002,म्याद सकिएको पासपोट renew गर्न पुरानै लिएर जाने कि नयाँ form भर्ने?,Devanagari,ne,passport,specific,medium,S5,CHIT-PAS-002;PASS-PROC-003,intentional spelling variation; code-switching; compound yes/no
+PAS-Q003,"हराएको राहदानीको copy पनि छैन, अब फेरि बनाउन कहाँ जाने?",Devanagari,ne,passport,specific,medium,S6,TANA-PAS-003;BAIT-PAS-003,lost document; code-switching
+PAS-Q004,मोबाइलबाट e-passport application भरेपछि print नगरी screenshot देखाउँदा हुन्छ कि हुँदैन?,Devanagari,ne,passport,specific,medium,S8,CHIT-PAS-001;PASS-PROC-004,online-first; code-switching; compound yes/no
+PAS-Q005,"फाराम बुझाइसकेँ तर message आएको छैन, तयार भयो कि भएन कसरी थाहा पाउने?",Devanagari,ne,passport,specific,long,S15,CHIT-PAS-003;TANA-PAS-002,after submission; conversational
+PAS-Q006,pasport kati din?,Romanized,ne-romanized,passport,broad,short,S10,RAME-PAS-001,fragmentary; intentional spelling variation
+PAS-Q007,expire bhayeko passport renew garna appointment feri lina parcha?,Romanized,ne-romanized,passport,specific,medium,S5,CHIT-PAS-002;PASS-PROC-004,renewal; code-switching
+PAS-Q008,passport harayo police report chaincha ki sidai naya banauna milcha?,Romanized,ne-romanized,passport,specific,medium,S6,TANA-PAS-003;BAIT-PAS-003,lost document; compound yes/no
+PAS-Q009,"phone bata form bharda date select bhayena, aba office gayera tyahi bharna milcha ki",Romanized,ne-romanized,passport,specific,long,S8,PASS-PROC-003;PASS-PROC-004,online-first; ends with ki
+PAS-Q010,"biometric disake re fee pani tireko re tara passport kahile aaucha vanera kei msg aayena re, status kata herne?",Romanized,ne-romanized,passport,specific,long,S15,CHIT-PAS-003;TANA-PAS-002,rambling repeated re; spelling variation; after submission
+PAS-Q011,Can an expired passport be renewed online from my phone?,Latin,en,passport,specific,medium,S5,CHIT-PAS-002;PASS-PROC-004,renewal; online-first
+PAS-Q012,How many days does urgent passport service actually take?,Latin,en,passport,specific,medium,S10,BAIT-PAS-002;PASS-FEE-001,time-pressed; urgent service
+PAS-Q013,What happens next after I submit the e-passport form?,Latin,en,passport,moderate,medium,S15,CHIT-PAS-001;PASS-PROC-001,after submission
+PAS-Q014,Which office is faster for replacing a passport lost abroad?,Latin,en,passport,specific,medium,S6,TANA-PAS-003;BAIT-PAS-003,comparison; lost document
+PAS-R2-Q001,पासपोर्ट fee कति?,Mixed,mixed,passport,broad,short,S9,PASS-FEE-001,fragmentary; code-switched; cost-conscious
+PAS-R2-Q002,राहदानी विदेशबाट renew?,Devanagari,ne,passport,broad,short,S4,CHIT-PAS-002,fragmentary; diaspora; code-switching
+PAS-R2-Q003,द्रुत सेवामा ३४ र ६६ पेजको दस्तुर फरक कति छ?,Devanagari,ne,passport,specific,medium,S9,BAIT-PAS-002;PASS-FEE-001,cost-conscious; urgent
+PAS-R2-Q004,"बच्चा विदेशमा जन्मेको हो, embassy बाट passport निकाल्न कुन कागज चाहिन्छ?",Mixed,mixed,passport,specific,long,S4,MORA-PAS-001;PASS-DOC-002,code-switched; diaspora; child passport
+PAS-R2-Q005,"आवेदक बिरामी छ, तयार राहदानी परिवारले बुझ्न मिल्छ कि?",Devanagari,ne,passport,specific,medium,S7,CHIT-PAS-003;TANA-PAS-002,family representative; compound yes/no
+PAS-R2-Q006,urgent pasport ko paisa kati parcha?,Romanized,ne-romanized,passport,specific,medium,S12,BAIT-PAS-002;PASS-FEE-001,spelling variation; Romanized-only
+PAS-R2-Q007,"bidesh ma baschu, Nepal ko passport renew ko form eta bata bharna milcha?",Romanized,ne-romanized,passport,specific,long,S4,CHIT-PAS-002;PASS-PROC-004,diaspora; online process
+PAS-R2-Q008,afai jana nasakne hajurama ko ready passport chhora le collect garna milcha ki,Romanized,ne-romanized,passport,specific,long,S7,CHIT-PAS-003;TANA-PAS-002,family representative; spelling variation; ends with ki
+PAS-R2-Q009,Can a relative collect a completed passport with written authorization?,Latin,en,passport,specific,medium,S7,CHIT-PAS-003;TANA-PAS-002,family representative
+PAS-R2-Q010,Is there an emergency passport option when travel is tomorrow?,Latin,en,passport,specific,medium,S1,BAIT-PAS-002,urgent travel
+SOC-Q001,भत्ता रिनुअल?,Devanagari,ne,social_security,broad,short,S15,SOC-SURY-001,fragmentary; intentional spelling variation; after submission
+SOC-Q002,"लाभग्राही भनेको को हो, सजिलो भाषामा बुझाइदिनु?",Devanagari,ne,social_security,moderate,medium,S3,SOC-MOW-009;SOC-SHAN-001,confused by official language
+SOC-Q003,"बुबा हिँड्न सक्नुहुन्न, वृद्धभत्ताको form छोराले बुझाउन मिल्छ कि?",Devanagari,ne,social_security,specific,medium,S7,SOC-MOW-001;SOC-SHAN-002,family representative; code-switching; compound yes/no
+SOC-Q004,"रातो card भएको अपाङ्गलाई महिनाको कति पैसा आउँछ, कुनै शुल्क तिर्नुपर्छ?",Devanagari,ne,social_security,specific,long,S9,SOC-MOW-005;SOC-SHAN-005,code-switching; cost-conscious
+SOC-Q005,"दुर्गम गाउँमा बस्छु, भत्ता renewal गर्न वडा पुग्नैपर्छ कि अरूले गरिदिन मिल्छ?",Devanagari,ne,social_security,specific,long,S11,SOC-SURY-001,code-switching; rural/remote; compound yes/no
+SOC-Q006,briddha bhatta kati?,Romanized,ne-romanized,social_security,broad,short,S9,SOC-MOW-001,fragmentary; informal spelling; amount query
+SOC-Q007,budho buba ko bhatta card chhora le renew garna milcha?,Romanized,ne-romanized,social_security,specific,medium,S7,SOC-SURY-001;SOC-SHAN-002,family representative; spelling variation
+SOC-Q008,ekal mahila ra bidhawa bhatta ko farak simple ma k ho?,Romanized,ne-romanized,social_security,moderate,medium,S3,SOC-MOW-003;SOC-MOW-004,confused by official language
+SOC-Q009,"ward office dherai tada cha, samajik suraksha ko form aru le bujhauna milcha?",Romanized,ne-romanized,social_security,specific,medium,S11,SOC-MOW-009,rural/remote; spelling variation
+SOC-Q010,"bhatta ko nibedan disake re naam list ma aayena re, aba status kata sodhne re ki",Romanized,ne-romanized,social_security,specific,long,S15,SOC-MOW-009;SOC-SHAN-001,rambling repeated re; after submission; ends with ki
+SOC-Q011,Can my son renew my senior allowance card?,Latin,en,social_security,specific,medium,S7,SOC-SURY-001;SOC-SHAN-002,family representative
+SOC-Q012,How much monthly allowance does a blue disability card receive?,Latin,en,social_security,specific,medium,S9,SOC-MOW-006;SOC-SHAN-005,amount query
+SOC-Q013,What happens after I submit a social security allowance application?,Latin,en,social_security,moderate,medium,S15,SOC-MOW-009,after submission
+SOC-Q014,Where can a remote village resident apply for child allowance?,Latin,en,social_security,specific,medium,S11,SOC-MOW-008;SOC-SHAN-006,rural/remote
+SOC-R2-Q001,भत्ता online खुल्यो?,Mixed,mixed,social_security,broad,short,S8,SOC-MOW-009,fragmentary; code-switched; online-first
+SOC-R2-Q002,विधवा भत्ता आजै?,Devanagari,ne,social_security,broad,short,S1,SOC-MOW-004;SOC-SHAN-003,fragmentary; urgent
+SOC-R2-Q003,"पहिलो पटक एकल महिला भत्ता माग्दै छु, सुरुमा कुन कागज जुटाउने?",Devanagari,ne,social_security,specific,medium,S2,SOC-MOW-003;SOC-SHAN-004,first-time application
+SOC-R2-Q004,"विदेशमा छु, आमाको विधवा allowance को आवेदन नेपालमा दिदीले दिन मिल्छ कि?",Mixed,mixed,social_security,specific,long,S4,SOC-MOW-004;SOC-SHAN-003;SOC-MOW-009,code-switched; diaspora; compound yes/no
+SOC-R2-Q005,आजै अपाङ्गता भत्ताको निवेदन बुझाउन कुन वडा र कति बजेसम्म जाने?,Devanagari,ne,social_security,specific,medium,S1,SOC-MOW-005;SOC-MOW-006;SOC-MOW-009,urgent application
+SOC-R2-Q006,pahilo choti dalit bachcha bhatta ko form kasari bharne?,Romanized,ne-romanized,social_security,specific,medium,S2,SOC-MOW-008;SOC-SHAN-006,Romanized-only; spelling variation; first-time
+SOC-R2-Q007,online bata bhatta application pathauna milxa ki ward nai janu parcha?,Romanized,ne-romanized,social_security,specific,medium,S8,SOC-MOW-009,online-first; spelling variation; compound yes/no
+SOC-R2-Q008,bidesh basne chhora le Nepal ko 70 barsa pugnu bhako aama ko briddha bhatta apply garna milcha ki,Romanized,ne-romanized,social_security,specific,long,S12,SOC-MOW-001;SOC-SHAN-002;SOC-MOW-009,Romanized-only; diaspora; ends with ki
+SOC-R2-Q009,Can a first-time applicant submit a widow allowance form online?,Latin,en,social_security,specific,medium,S8,SOC-MOW-004;SOC-SHAN-003;SOC-MOW-009,online-first; first-time
+SOC-R2-Q010,How can someone abroad arrange a senior allowance application in Nepal?,Latin,en,social_security,specific,medium,S4,SOC-MOW-001;SOC-SHAN-002;SOC-MOW-009,diaspora; family support
+TAX-Q001,VAT आजै?,Devanagari,ne,tax,broad,short,S1,TAX-IRD-004,fragmentary; urgent filing
+TAX-Q002,"आजै return बुझाउनुछ, taxpayer portal मा छिटो कहाँबाट submit गर्ने?",Devanagari,ne,tax,specific,medium,S1,TAX-IRD-001;TAX-IRD-004,code-switching; urgent filing
+TAX-Q003,मोबाइलबाट VAT विवरण भर्न मिल्छ कि computer नै चाहिन्छ?,Devanagari,ne,tax,specific,medium,S8,TAX-IRD-001;TAX-IRD-003,code-switching; online-first; compound yes/no
+TAX-Q004,"भ्याट return बुझाउँदा जम्मा कति पैसा लाग्छ, portal को छुट्टै fee पनि तिर्नुपर्छ?",Devanagari,ne,tax,specific,long,S9,TAX-IRD-003;TAX-IRD-004,intentional spelling variation; code-switching; cost-conscious
+TAX-Q005,"फाराम submit गरिसकेँ तर verify भएको देखाएन, अब फेरि login गरेर के गर्ने?",Devanagari,ne,tax,specific,long,S15,TAX-IRD-005;TAX-IRD-007,after submission; code-switching
+TAX-Q006,vat deadline kahile?,Romanized,ne-romanized,tax,broad,short,S10,TAX-IRD-003;TAX-IRD-004,fragmentary; time-pressed
+TAX-Q007,"aaja last date ho, VAT return chito kasari bujhaune?",Romanized,ne-romanized,tax,specific,medium,S1,TAX-IRD-004,urgent filing; informal grammar
+TAX-Q008,phone bata tax return ko data entry garna milcha?,Romanized,ne-romanized,tax,specific,medium,S8,TAX-IRD-001;TAX-IRD-003,online-first; code-switching
+TAX-Q009,submission number lina kati charge lagcha ani feri return file garda paisa tirna parcha?,Romanized,ne-romanized,tax,specific,long,S9,TAX-IRD-002;TAX-IRD-004,cost-conscious; natural code-switching
+TAX-Q010,"business banda gareko re tara final VAT bujhayeko chaina re, close return aile halna milcha ki",Romanized,ne-romanized,tax,specific,long,S10,TAX-IRD-006,repeated re; spelling variation; deadline; ends with ki
+TAX-Q011,Can I file today’s VAT return entirely online?,Latin,en,tax,specific,medium,S1,TAX-IRD-001;TAX-IRD-004,urgent; online-first
+TAX-Q012,How much does submitting a VAT return cost altogether?,Latin,en,tax,specific,medium,S9,TAX-IRD-004,cost-conscious
+TAX-Q013,What is the deadline for a close-of-business return?,Latin,en,tax,specific,medium,S10,TAX-IRD-006,time-pressed; business closure
+TAX-Q014,Where do I check whether my submitted return was verified?,Latin,en,tax,specific,medium,S15,TAX-IRD-007,after submission; verification
+TAX-R2-Q001,VAT login हरायो?,Mixed,mixed,tax,broad,short,S6,TAX-IRD-005,fragmentary; code-switched; lost login details
+TAX-R2-Q002,नयाँ VAT विवरण?,Devanagari,ne,tax,broad,short,S2,TAX-IRD-001;TAX-IRD-003,fragmentary; first-time
+TAX-R2-Q003,"submission number पहिलोचोटि कसरी लिने, त्यसपछि विवरण कहाँ भर्ने?",Devanagari,ne,tax,specific,medium,S2,TAX-IRD-002;TAX-IRD-003,first-time; spelling variation; code-switching
+TAX-R2-Q004,"विदेशमा छु, नेपालमा मेरो VAT return accountant ले login गरेर बुझाउन मिल्छ कि?",Mixed,mixed,tax,specific,long,S4,TAX-IRD-004;TAX-IRD-005,code-switched; diaspora; compound yes/no
+TAX-R2-Q005,"गाउँमा internet कमजोर छ, save गरेको विवरण पछि अर्को ठाउँबाट खोल्न मिल्छ?",Devanagari,ne,tax,specific,long,S11,TAX-IRD-003;TAX-IRD-005,code-switching; rural/remote
+TAX-R2-Q006,"vat ko submission no birsiyo, feri kasari nikalne?",Romanized,ne-romanized,tax,specific,medium,S6,TAX-IRD-002,spelling variation; lost reference number
+TAX-R2-Q007,pahilo patak return halda monthly ki trimester period choose garne?,Romanized,ne-romanized,tax,specific,medium,S2,TAX-IRD-003,Romanized-only; first-time; compound yes/no
+TAX-R2-Q008,bidesh bata taxpayer portal kholera saved VAT return submit garna milcha ki,Romanized,ne-romanized,tax,specific,medium,S12,TAX-IRD-004;TAX-IRD-005,Romanized-only; diaspora; ends with ki
+TAX-R2-Q009,Can I recover a VAT return when the submission number is lost?,Latin,en,tax,specific,medium,S6,TAX-IRD-002;TAX-IRD-005,lost submission details
+TAX-R2-Q010,How can a rural taxpayer reopen a saved return from another computer?,Latin,en,tax,specific,medium,S11,TAX-IRD-003;TAX-IRD-005,rural/remote
+VOT-Q001,भोटर नाम कहाँ?,Devanagari,ne,voter_registration,broad,short,S2,VOT-ECN-003,fragmentary; first-time
+VOT-Q002,"पहिलो पटक voter registration गर्दै छु, सुरु कहाँबाट गर्ने?",Devanagari,ne,voter_registration,moderate,medium,S2,VOT-ECN-001;VOT-ECN-002,code-switching; first-time
+VOT-Q003,"नामावली अद्यावधिक भनेको के हो, सजिलो भाषामा बुझाइदिनु?",Devanagari,ne,voter_registration,moderate,medium,S3,VOT-ECN-005,confused by official language
+VOT-Q004,मोबाइलबाट मतदाता नाम दर्ता गर्न मिल्छ कि कार्यालय नै जानुपर्छ?,Devanagari,ne,voter_registration,specific,medium,S8,VOT-ECN-002;VOT-ECN-003,online-first; compound yes/no
+VOT-Q005,"भोटर कार्ड हरायो, मतदानको दिन कुन proof देखाए vote हाल्न पाइन्छ?",Devanagari,ne,voter_registration,specific,medium,S14,VOT-ECN-010,code-switching; voting-day verification
+VOT-Q006,voter id harayo?,Romanized,ne-romanized,voter_registration,broad,short,S14,VOT-ECN-010,fragmentary; informal spelling
+VOT-Q007,pahilo choti matadata namawali ma naam halna k k kagaj chaincha?,Romanized,ne-romanized,voter_registration,specific,medium,S2,VOT-ECN-001;VOT-ECN-002,first-time; spelling variation
+VOT-Q008,phone bata voter registration ko form bharna milcha?,Romanized,ne-romanized,voter_registration,specific,medium,S8,VOT-ECN-002,online-first; code-switching
+VOT-Q009,"district office dherai tada cha, najik ko ward ma voter naam darta garna milcha ki",Romanized,ne-romanized,voter_registration,specific,long,S11,VOT-ECN-003;VOT-ECN-004,rural/remote; spelling variation; ends with ki
+VOT-Q010,"address sareko re tara voter list ma puranai thau cha re, transfer garna kun proof mancha re?",Romanized,ne-romanized,voter_registration,specific,long,S14,VOT-ECN-005,rambling repeated re; address update; verification
+VOT-Q011,Can I register on the voter list from my phone?,Latin,en,voter_registration,specific,medium,S8,VOT-ECN-002,online-first
+VOT-Q012,Which documents are accepted for first-time voter registration?,Latin,en,voter_registration,specific,medium,S14,VOT-ECN-001,verification; first-time
+VOT-Q013,Where can someone living far from the district office register to vote?,Latin,en,voter_registration,specific,long,S11,VOT-ECN-003;VOT-ECN-004,rural/remote
+VOT-Q014,How do I correct a wrong address on the voter roll?,Latin,en,voter_registration,specific,medium,S3,VOT-ECN-005,voter-roll update
+VOT-R2-Q001,भोटर correction आजै?,Mixed,mixed,voter_registration,broad,short,S1,VOT-ECN-005,fragmentary; code-switched; urgent
+VOT-R2-Q002,फोटो कार्ड हरायो?,Devanagari,ne,voter_registration,broad,short,S6,VOT-ECN-010,fragmentary; lost document
+VOT-R2-Q003,आजै मतदाता सूचीमा गल्ती सच्याउन कुन कार्यालय र कति बजेसम्म जाने?,Devanagari,ne,voter_registration,specific,medium,S1,VOT-ECN-005,urgent voter-roll correction
+VOT-R2-Q004,"बुबा बिरामी हुनुहुन्छ, voter roll को दाबी छोराले बुझाउन मिल्छ कि?",Mixed,mixed,voter_registration,specific,long,S7,VOT-ECN-005,code-switched; family representative; compound yes/no
+VOT-R2-Q005,परिचयपत्रको अर्को प्रति निकाल्दा कति शुल्क तिर्नुपर्छ?,Devanagari,ne,voter_registration,specific,medium,S9,VOT-ECN-010,cost-conscious; lost document
+VOT-R2-Q006,"voter card ko photo bigryo, arko banauda kati paisa lagxa?",Romanized,ne-romanized,voter_registration,specific,medium,S9,VOT-ECN-004;VOT-ECN-010,spelling variation; cost-conscious
+VOT-R2-Q007,budho buba ko voter list correction chhora le garauna milcha?,Romanized,ne-romanized,voter_registration,specific,medium,S7,VOT-ECN-005,family representative; spelling variation
+VOT-R2-Q008,"nepali type aaudaina, roman letter ma voter list claim lekhda mancha ki",Romanized,ne-romanized,voter_registration,specific,long,S12,VOT-ECN-005,Romanized-only; spelling variation; ends with ki
+VOT-R2-Q009,Can a family member submit a voter-roll correction claim?,Latin,en,voter_registration,specific,medium,S7,VOT-ECN-005,family representative
+VOT-R2-Q010,How much does replacing a damaged voter card cost?,Latin,en,voter_registration,specific,medium,S9,VOT-ECN-010,cost-conscious; damaged card

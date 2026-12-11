@@ -1,0 +1,4 @@
+configuration,script,nDCG@10
+full,Romanized,0.1097
+no_terminology,Romanized,0.0575
+no_transliteration,Romanized,0.2159

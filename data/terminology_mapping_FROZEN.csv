@@ -1,0 +1,40 @@
+﻿citizen_term,government_term,script,category,notes
+nagrikta copy,नागरिकताको प्रमाणपत्रको प्रतिलिपि,romanized,citizenship,Romanized copy request maps to the official replacement-certificate wording. Query: CIT-R2-Q006; Document: TANA-CIT-004.
+non resident citizenship,गैर आवासीय नागरिकता प्रमाणपत्र,romanized,citizenship,Citizen English phrasing maps to the formal NRN citizenship term. Query: CIT-Q009; Document: CHIT-CIT-004.
+नाबालक id,नाबालक परिचयपत्र,mixed,citizenship,Mixed-script everyday ID wording maps to the official minor identity-card term. Query: CIT-R2-Q005; Document: TANA-CIT-006.
+urgent pasport,द्रुत सेवा,romanized,passport,Informal urgent-passport wording maps to the official expedited-service term. Query: PAS-R2-Q006; Document: BAIT-PAS-002.
+passport renew,राहदानी नविकरण,romanized,passport,Romanized renewal wording maps to the formal passport-renewal term. Query: PAS-Q007; Document: CHIT-PAS-002.
+birth registration,जन्म दर्ता,latin,birth_death_marriage,English service wording maps to the official Nepali event-registration term. Query: BIR-Q012; Document: BIR-BAIT-001.
+death registration,मृत्यु दर्ता,mixed,birth_death_marriage,English phrase embedded in Nepali maps to formal death registration. Query: BIR-Q002; Document: BIR-BAIT-012.
+bibaha darta,विवाह दर्ता,romanized,birth_death_marriage,Romanized citizen spelling maps to formal marriage registration. Query: BIR-Q006; Document: BIR-BAIT-005.
+basai sarai,बसाई सराई दर्ता,romanized,birth_death_marriage,Romanized migration phrase maps to the formal registration term. Query: BIR-Q009; Document: BIR-BAIT-008.
+divorce darta,सम्बन्ध विच्छेद दर्ता,romanized,birth_death_marriage,Code-mixed informal divorce wording maps to the formal civil-registration term. Query: BIR-R2-Q006; Document: BIR-BAIT-010.
+lalpurja,जग्गाधनी प्रमाण पुर्जा,romanized,land_registration,Everyday lalpurja maps to the formal landowner certificate wording. Query: LAND-Q007; Document: LAND-DAIL-009.
+jagga namesari,नामसारी,romanized,land_registration,Citizen land-transfer phrase maps to the formal name-transfer service. Query: LAND-Q006; Document: LAND-DAIL-002.
+dakhil kharej,दाखिल खारेज,latin,land_registration,Latin-script legal phrase maps to the formal Devanagari terminology. Query: LAND-Q011; Document: LAND-DAIL-005.
+company register,Company Registration,mixed,business_registration,Citizen verb phrase maps to the formal registration process wording. Query: BUS-Q002; Document: BUS-OCR-003.
+naam available,Company Name Available,romanized,business_registration,Informal availability check maps to the portal status phrase. Query: BUS-Q008; Document: BUS-OCR-004.
+नाम reserve,Name Reservation,mixed,business_registration,Code-mixed citizen wording maps to the formal reservation module. Query: BUS-Q003; Document: BUS-OCR-004.
+company objective,Company objectives,romanized,business_registration,Citizen singular wording maps to the formal NSIC objectives term. Query: BUS-Q010; Document: BUS-OCR-005.
+ocr account,Create User,latin,business_registration,Citizen account wording maps to the portal’s formal user-creation action. Query: BUS-Q011; Document: BUS-OCR-001.
+taxpayer portal,Taxpayer Portal,mixed,tax,Citizen portal name maps to the official portal wording. Query: TAX-Q002; Document: TAX-IRD-001.
+vat विवरण,Vat Return Data Entry,mixed,tax,Informal VAT-details wording maps to the formal return-entry operation. Query: TAX-Q003; Document: TAX-IRD-003.
+close return,Close of business return,romanized,tax,Informal close-return wording maps to the formal final business return. Query: TAX-Q010; Document: TAX-IRD-006.
+study noc,Students Studying Abroad,mixed,education,Citizen NOC shorthand maps to the formal No Objection concept used by the service. Query: EDU-Q003; Document: NOC-EDU-013.
+nhpc registration,नाम दर्ता,romanized,education,Citizen professional-registration wording maps to the council’s formal registration term. Query: EDU-Q008; Document: EDU-NHPC-001.
+vet council exam,नाम दर्ता परीक्षा,romanized,education,Informal veterinary council exam wording maps to the formal registration examination. Query: EDU-Q011; Document: EDU-VCN-001.
+briddha bhatta,जेष्ठ नागरिक भत्ता,romanized,social_security,Everyday Romanized old-age allowance maps to the formal senior-citizen allowance. Query: SOC-Q006; Document: SOC-SHAN-002.
+blue disability card,नीलो रंगको अपाङ्गता परिचय पत्र,latin,social_security,Citizen colour-card phrase maps to the formal disability-card wording. Query: SOC-Q012; Document: SOC-MOW-006.
+भत्ता renewal,सामाजिक सुरक्षा भत्ता परिचयपत्र नवीकरण,romanized,social_security,Informal allowance renewal maps to the formal card-renewal service. Query: SOC-Q005; Document: SOC-SURY-001.
+health bima,स्वास्थ्य बीमा,romanized,health,Citizen Romanized insurance wording maps to the formal health-insurance term. Query: HEA-R2-Q006; Document: HEA-HIB-003.
+free bed,निःशुल्क उपचार सेवा,mixed,health,Everyday free-bed query maps to the formal free-treatment service. Query: HEA-Q001; Document: HEA-KMC-002.
+free video,भिडियो एक्स-रे सेवा,latin,health,Citizen imaging shorthand maps to the formal free video X-ray service. Query: HEA-Q014; Document: HEA-KMC-004.
+driving license,सवारी चालक अनुमतिपत्र,romanized,driving_license,Everyday English loan phrase maps to the formal driving permit term. Query: DRV-Q007; Document: DRV-DOTM-003.
+category थप्ने,अनुमतिपत्र वर्ग थप,mixed,driving_license,Informal category-addition wording maps to the formal licence-class addition. Query: DRV-Q004; Document: DRV-DOTM-004.
+license duplicate,सवारी चालक अनुमतिपत्र प्रतिलिपि,romanized,driving_license,Citizen duplicate wording maps to the formal licence-copy service. Query: DRV-R2-Q006; Document: DRV-DOTM-006.
+voter id,मतदाता परिचयपत्र,romanized,voter_registration,Citizen English abbreviation maps to the formal voter identity card. Query: VOT-Q006; Document: VOT-ECN-010.
+voter list correction,नामावलीमा रहेका त्रुटि सच्याउने,romanized,voter_registration,Citizen correction phrase maps to the official voter-roll correction action. Query: VOT-R2-Q007; Document: VOT-ECN-005.
+voter list,मतदाता नामावली दर्ता,latin,voter_registration,English citizen phrase maps to formal voter-roll registration. Query: VOT-Q011; Document: VOT-ECN-002.
+ward sifaris,सम्बन्धित वडा कार्यालय,romanized,local_government,Citizen ward-recommendation wording maps to the official responsible ward office context. Query: LOC-Q006; Document: LOC-KALI-001.
+nata pramanit,नाता प्रमाणित,romanized,local_government,Romanized citizen wording maps to the formal kinship-verification service. Query: LOC-Q007; Document: LOC-KALI-002.
+gharbeti kar,घर वहाल कर,romanized,local_government,Everyday landlord-tax wording maps to the formal house-rent tax term. Query: LOC-Q010; Document: LOC-SHUD-003.
